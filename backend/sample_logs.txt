@@ -1,0 +1,6 @@
+GET /users 200 120ms
+POST /login 500 3500ms
+GET /payments 503 4200ms
+GET /profile 200 100ms
+POST /orders 500 5000ms
+GET /search 504 6000ms
